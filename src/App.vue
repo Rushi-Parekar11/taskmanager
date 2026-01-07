@@ -17,7 +17,7 @@
       </div>
 
       <!-- <div class="h-px bg-gray-500 my-4"></div> -->
-      <h1 class="text-center text-white mt-10 font-bold">All Tasks </h1>
+      <h1 class="text-center text-white mt-10 font-bold">All Tasks here</h1>
       <p v-if="tasks.length === 0" class="text-white text-center mt-15 font-bold">No tasks</p>
 
       <div class="flex flex-wrap gap-1">
